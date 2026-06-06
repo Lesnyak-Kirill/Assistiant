@@ -1,0 +1,73 @@
+{
+  "test_date": "2026-04-24T22:55:16.411616",
+  "total_tests": 6,
+  "passed": 6,
+  "failed": 0,
+  "success_rate": 100.0,
+  "total_duration_sec": 177.303636,
+  "results": [
+    {
+      "name": "TC-001: Транскрибация",
+      "status": "PASS",
+      "error": null,
+      "duration_sec": 65.60043835639954,
+      "details": {
+        "text_length": 1946,
+        "words_count": 277,
+        "file_used": "big_test2.mp3"
+      }
+    },
+    {
+      "name": "TC-002: Распределение ролей",
+      "status": "PASS",
+      "error": null,
+      "duration_sec": 5.5135557651519775,
+      "details": {
+        "participants": 3
+      }
+    },
+    {
+      "name": "TC-003: Генерация саммари",
+      "status": "PASS",
+      "error": null,
+      "duration_sec": 6.3596861362457275,
+      "details": {
+        "summary_length": 426
+      }
+    },
+    {
+      "name": "TC-004: Создание протокола",
+      "status": "PASS",
+      "error": null,
+      "duration_sec": 7.604053735733032,
+      "details": {
+        "protocol_length": 805
+      }
+    },
+    {
+      "name": "TC-005: Извлечение задач",
+      "status": "PASS",
+      "error": null,
+      "duration_sec": 6.520447492599487,
+      "details": {
+        "tasks_count": 2
+      }
+    },
+    {
+      "name": "TC-006: Полный пайплайн",
+      "status": "PASS",
+      "error": null,
+      "duration_sec": 85.70457983016968,
+      "details": {
+        "output_files": {
+          "meeting_id": "test_meeting_auto",
+          "transcript_len": 1952,
+          "participants_count": 2,
+          "tasks_count": 4,
+          "duration_sec": 85.702465,
+          "output_dir": "C:\\Assistiant\\Kod_IC\\data\\output"
+        }
+      }
+    }
+  ]
+}
